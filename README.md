@@ -133,3 +133,6 @@ All by Scott Buckley, www.scottbuckley.com.au, released under CC BY 4.0 (loudnes
 - [Vanguard](https://www.scottbuckley.com.au/library/vanguard/)
 - [Chronicle](https://www.scottbuckley.com.au/library/chronicle/)
 - [And Then We Rest](https://www.scottbuckley.com.au/library/and-then-we-rest/)
+
+## Film props
+- [Vintage Crutches 01](https://polyhaven.com/a/vintage_crutches_01), James Ray Cock, Poly Haven, CC0

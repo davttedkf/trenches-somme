@@ -1,111 +1,111 @@
 {
  "textures": {
   "mud": {
-   "color": "textures/mud_color.webp",
-   "normal": "textures/mud_normal.webp",
-   "roughness": "textures/mud_rough.webp",
+   "color": "textures/mud_color.ktx2",
+   "normal": "textures/mud_normal.ktx2",
+   "roughness": "textures/mud_rough.ktx2",
    "tile": 1.6
   },
   "tracks": {
-   "color": "textures/tracks_color.webp",
-   "normal": "textures/tracks_normal.webp",
-   "roughness": "textures/tracks_rough.webp"
+   "color": "textures/tracks_color.ktx2",
+   "normal": "textures/tracks_normal.ktx2",
+   "roughness": "textures/tracks_rough.ktx2"
   },
   "planks": {
-   "color": "textures/planks_color.webp",
-   "normal": "textures/planks_normal.webp",
-   "roughness": "textures/planks_rough.webp"
+   "color": "textures/planks_color.ktx2",
+   "normal": "textures/planks_normal.ktx2",
+   "roughness": "textures/planks_rough.ktx2"
   },
   "hessian": {
-   "color": "textures/hessian_color.webp",
-   "normal": "textures/hessian_normal.webp",
-   "roughness": "textures/hessian_rough.webp"
+   "color": "textures/hessian_color.ktx2",
+   "normal": "textures/hessian_normal.ktx2",
+   "roughness": "textures/hessian_rough.ktx2"
   },
   "snow": {
-   "color": "textures/snow_color.webp",
-   "normal": "textures/snow_normal.webp",
-   "roughness": "textures/snow_rough.webp",
+   "color": "textures/snow_color.ktx2",
+   "normal": "textures/snow_normal.ktx2",
+   "roughness": "textures/snow_rough.ktx2",
    "tile": 2.0
   },
   "bark": {
-   "color": "textures/bark_color.webp",
-   "normal": "textures/bark_normal.webp",
-   "roughness": "textures/bark_rough.webp"
+   "color": "textures/bark_color.ktx2",
+   "normal": "textures/bark_normal.ktx2",
+   "roughness": "textures/bark_rough.ktx2"
   },
   "iron": {
-   "color": "textures/iron_color.webp",
-   "normal": "textures/iron_normal.webp",
-   "roughness": "textures/iron_rough.webp"
+   "color": "textures/iron_color.ktx2",
+   "normal": "textures/iron_normal.ktx2",
+   "roughness": "textures/iron_rough.ktx2"
   },
   "concrete": {
-   "color": "textures/concrete_color.webp",
-   "normal": "textures/concrete_normal.webp",
-   "roughness": "textures/concrete_rough.webp"
+   "color": "textures/concrete_color.ktx2",
+   "normal": "textures/concrete_normal.ktx2",
+   "roughness": "textures/concrete_rough.ktx2"
   },
   "redbrick": {
-   "color": "textures/redbrick_color.webp",
-   "normal": "textures/redbrick_normal.webp",
-   "roughness": "textures/redbrick_rough.webp",
+   "color": "textures/redbrick_color.ktx2",
+   "normal": "textures/redbrick_normal.ktx2",
+   "roughness": "textures/redbrick_rough.ktx2",
    "tile": 1.2000000476837158
   },
   "limestone": {
-   "color": "textures/limestone_color.webp",
-   "normal": "textures/limestone_normal.webp",
-   "roughness": "textures/limestone_rough.webp",
+   "color": "textures/limestone_color.ktx2",
+   "normal": "textures/limestone_normal.ktx2",
+   "roughness": "textures/limestone_rough.ktx2",
    "tile": 2.0
   },
   "plaster": {
-   "color": "textures/plaster_color.webp",
-   "normal": "textures/plaster_normal.webp",
-   "roughness": "textures/plaster_rough.webp",
+   "color": "textures/plaster_color.ktx2",
+   "normal": "textures/plaster_normal.ktx2",
+   "roughness": "textures/plaster_rough.ktx2",
    "tile": 1.0
   },
   "oldwood": {
-   "color": "textures/oldwood_color.webp",
-   "normal": "textures/oldwood_normal.webp",
-   "roughness": "textures/oldwood_rough.webp",
+   "color": "textures/oldwood_color.ktx2",
+   "normal": "textures/oldwood_normal.ktx2",
+   "roughness": "textures/oldwood_rough.ktx2",
    "tile": 0.5
   },
   "oak": {
-   "color": "textures/oak_color.webp",
-   "normal": "textures/oak_normal.webp",
-   "roughness": "textures/oak_rough.webp",
+   "color": "textures/oak_color.ktx2",
+   "normal": "textures/oak_normal.ktx2",
+   "roughness": "textures/oak_rough.ktx2",
    "tile": 0.9999990463256836
   },
   "rust": {
-   "color": "textures/rust_color.webp",
-   "normal": "textures/rust_normal.webp",
-   "roughness": "textures/rust_rough.webp",
+   "color": "textures/rust_color.ktx2",
+   "normal": "textures/rust_normal.ktx2",
+   "roughness": "textures/rust_rough.ktx2",
    "tile": 1.0
   },
   "debris": {
-   "color": "textures/debris_color.webp",
-   "normal": "textures/debris_normal.webp",
-   "roughness": "textures/debris_rough.webp",
+   "color": "textures/debris_color.ktx2",
+   "normal": "textures/debris_normal.ktx2",
+   "roughness": "textures/debris_rough.ktx2",
    "tile": 2.0
   },
   "snow2": {
-   "color": "textures/snow2_color.webp",
-   "normal": "textures/snow2_normal.webp",
-   "roughness": "textures/snow2_rough.webp",
+   "color": "textures/snow2_color.ktx2",
+   "normal": "textures/snow2_normal.ktx2",
+   "roughness": "textures/snow2_rough.ktx2",
    "tile": 2.0
   },
   "soil": {
-   "color": "textures/soil_color.webp",
-   "normal": "textures/soil_normal.webp",
-   "roughness": "textures/soil_rough.webp",
+   "color": "textures/soil_color.ktx2",
+   "normal": "textures/soil_normal.ktx2",
+   "roughness": "textures/soil_rough.ktx2",
    "tile": 1.9999996423721313
   },
   "walnut": {
-   "color": "textures/walnut_color.webp",
-   "normal": "textures/walnut_normal.webp",
-   "roughness": "textures/walnut_rough.webp",
+   "color": "textures/walnut_color.ktx2",
+   "normal": "textures/walnut_normal.ktx2",
+   "roughness": "textures/walnut_rough.ktx2",
    "tile": 1.0
   },
   "trunk": {
-   "color": "textures/trunk_color.webp",
-   "normal": "textures/trunk_normal.webp",
-   "roughness": "textures/oak_rough.webp",
+   "color": "textures/trunk_color.ktx2",
+   "normal": "textures/trunk_normal.ktx2",
+   "roughness": "textures/oak_rough.ktx2",
    "tile": 1.25
   }
  },
