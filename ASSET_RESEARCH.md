@@ -106,6 +106,8 @@ Every item below is free, was downloaded and is in the game. New items in this u
 | Old burlap bag photo scan | Teilor Andersen (modified) | <https://sketchfab.com/3d-models/old-burlap-bag-photo-scan-d52b9c947f994d528e872f71a1cabba1> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
 | FREE Old war ammo case WW1-WW2 | remidoes3d (modified) | <https://sketchfab.com/3d-models/free-old-war-ammo-case-ww1-ww2-d5d50decc3464768ad979bbee29e51af> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
 | Mills Bomb | venomousbadger (modified) | <https://sketchfab.com/3d-models/mills-bomb-4e1d2979394742a89b186d304eafae1d> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
+| Sopwith Camel | bradacvojtech (modified) | <https://sketchfab.com/3d-models/sopwith-camel-70ad9a87976e4d4eaeedaa4cd78dc94b> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
+| Fokker D. VII Willhelm Hippert | Dominik Biały (modified) | <https://sketchfab.com/3d-models/fokker-d-vii-willhelm-hippert-7c44bfcbaff940afaa8071b4424187f7> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
 | American Walnut Veneer | Jenelle van Heerden, Poly Haven | <https://polyhaven.com/a/american_walnut_veneer> |  | CC0 | No | Weapons, props or surfaces |
 | Excavated Soil Wall | Amal Kumar, Poly Haven | <https://polyhaven.com/a/excavated_soil_wall> |  | CC0 | No | Weapons, props or surfaces |
 | Kokoro 82M, the voice on the radio | hexgrad | <https://huggingface.co/hexgrad/Kokoro-82M> |  | Apache 2.0 | Yes | Sound |

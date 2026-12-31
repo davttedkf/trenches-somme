@@ -46,6 +46,8 @@ These models, textures and sounds are used under the licences shown. Items marke
 - [Old burlap bag photo scan](https://sketchfab.com/3d-models/old-burlap-bag-photo-scan-d52b9c947f994d528e872f71a1cabba1) by Teilor Andersen (modified), CC BY 4.0
 - [FREE Old war ammo case WW1-WW2](https://sketchfab.com/3d-models/free-old-war-ammo-case-ww1-ww2-d5d50decc3464768ad979bbee29e51af) by remidoes3d (modified), CC BY 4.0
 - [Mills Bomb](https://sketchfab.com/3d-models/mills-bomb-4e1d2979394742a89b186d304eafae1d) by venomousbadger (modified), CC BY 4.0
+- [Sopwith Camel](https://sketchfab.com/3d-models/sopwith-camel-70ad9a87976e4d4eaeedaa4cd78dc94b) by bradacvojtech (modified), CC BY 4.0
+- [Fokker D. VII Willhelm Hippert](https://sketchfab.com/3d-models/fokker-d-vii-willhelm-hippert-7c44bfcbaff940afaa8071b4424187f7) by Dominik Biały (modified), CC BY 4.0
 - [American Walnut Veneer](https://polyhaven.com/a/american_walnut_veneer) by Jenelle van Heerden, Poly Haven, CC0
 - [Excavated Soil Wall](https://polyhaven.com/a/excavated_soil_wall) by Amal Kumar, Poly Haven, CC0
 - [Kokoro 82M, the voice on the radio](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad, Apache 2.0
