@@ -5,12 +5,10 @@ Every item below is free, was downloaded and is in the game. New items in this u
 | Asset | By | Page | Format | Licence | Credit needed | Used for |
 |---|---|---|---|---|---|---|
 | Trench set | Richi_n12 (modified) | <https://sketchfab.com/3d-models/trench-set-f91624a4e7bd4832ba06f8f7f3ff45e5> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
-| Sandbag Wall - 24MB | Mehdi Shahsavan (modified) | <https://sketchfab.com/3d-models/sandbag-wall-24mb-35f39f3b391040169eb04d9a339d88a5> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
 | Weathered Sandbag - 2048px² | Mark Peters (modified) | <https://sketchfab.com/3d-models/weathered-sandbag-2048px2-aff19e0501834ccaaf2c178a0f23751e> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
 | Barrier _ Wooden_ Barbed_ Wire Protection_13_MB | Mehdi Shahsavan (modified) | <https://sketchfab.com/3d-models/barrier---wooden--barbed--wire-protection-13-mb-a99f8daa113a4439b24869e41643ecb4> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
 | WW2 German Wehrmacht Soldier | Tactical_Beard (modified) | <https://sketchfab.com/3d-models/ww2-german-wehrmacht-soldier-8f519608b01247fbb9d7bc119ce961ff> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
 | German Stahlhelm m16 (ww1) | Janovich (modified) | <https://sketchfab.com/3d-models/german-stahlhelm-m16-ww1-13fe570e7eb04b5bb44275e966f2991a> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
-| Lee Enfield SMLE MKIII | skaveria (modified) | <https://sketchfab.com/3d-models/lee-enfield-smle-mkiii-7c35777ac96f4c6693b21a145a6dd7d5> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
 | Gewehr 98 (ww1) | Janovich (modified) | <https://sketchfab.com/3d-models/gewehr-98-ww1-387295724d4d40c3867098e096a63318> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
 | Bunker O3/23/A-160 Z | matousekfoto (modified) | <https://sketchfab.com/3d-models/bunker-o323a-160-z-11ae7599f3b640569f7ed4692acabf38> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
 | British WW1 Military Helmet (Broken and New) | NoodlePirate (modified) | <https://sketchfab.com/3d-models/british-ww1-military-helmet-broken-and-new-ca6bc7c0c6bd4b3cb18494265a4056fb> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
@@ -105,3 +103,15 @@ Every item below is free, was downloaded and is in the game. New items in this u
 | Vintage Oil Lamp (Poly Haven) | Parlour lamp, wrong for a dugout |
 | Call of Duty model rips (Sketchfab) | Not the uploader's to license |
 | Crowd and battle recordings of real modern wars (Freesound) | Wrong era, and real people |
+| Lee Enfield MKIII | Giuliano.Sgroi (modified) | <https://sketchfab.com/3d-models/lee-enfield-mkiii-f6a2160daf134071a84e3cae5f831875> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
+| Lewis Gun | Stanley441 (modified) | <https://sketchfab.com/3d-models/lewis-gun-fccd058c9c1640fba960aa44ba393f0a> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
+| WW1 Artillery | Lukas Bobor (modified) | <https://sketchfab.com/3d-models/ww1-artillery-4ee955fda8db4a2ea9e6a5fe7beded21> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
+| Old burlap bag photo scan | Teilor Andersen (modified) | <https://sketchfab.com/3d-models/old-burlap-bag-photo-scan-d52b9c947f994d528e872f71a1cabba1> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
+| FREE Old war ammo case WW1-WW2 | remidoes3d (modified) | <https://sketchfab.com/3d-models/free-old-war-ammo-case-ww1-ww2-d5d50decc3464768ad979bbee29e51af> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
+| Mills Bomb | venomousbadger (modified) | <https://sketchfab.com/3d-models/mills-bomb-4e1d2979394742a89b186d304eafae1d> |  | CC BY 4.0 | Yes | Weapons, props or surfaces |
+| American Walnut Veneer | Jenelle van Heerden, Poly Haven | <https://polyhaven.com/a/american_walnut_veneer> |  | CC0 | No | Weapons, props or surfaces |
+| Excavated Soil Wall | Amal Kumar, Poly Haven | <https://polyhaven.com/a/excavated_soil_wall> |  | CC0 | No | Weapons, props or surfaces |
+| Kokoro 82M, the voice on the radio | hexgrad | <https://huggingface.co/hexgrad/Kokoro-82M> |  | Apache 2.0 | Yes | Sound |
+| Four death cries | The Freedoom project (modified) | <https://github.com/freedoom/freedoom> |  | BSD 3-Clause | Yes | Sound |
+| Revolver Reload Break 2 | tkane0512, Freesound (modified) | <https://freesound.org/people/tkane0512/sounds/722902/> |  | CC0 | No | Sound |
+| three.js, Rapier, League Gothic, Barlow Condensed, Special Elite | their respective authors | <https://threejs.org> |  | MIT, Apache 2.0, OFL | Yes | Weapons, props or surfaces |

@@ -24,7 +24,8 @@
   "snow": {
    "color": "textures/snow_color.webp",
    "normal": "textures/snow_normal.webp",
-   "roughness": "textures/snow_rough.webp"
+   "roughness": "textures/snow_rough.webp",
+   "tile": 2.0
   },
   "bark": {
    "color": "textures/bark_color.webp",
@@ -82,6 +83,24 @@
    "normal": "textures/debris_normal.webp",
    "roughness": "textures/debris_rough.webp",
    "tile": 2.0
+  },
+  "snow2": {
+   "color": "textures/snow2_color.webp",
+   "normal": "textures/snow2_normal.webp",
+   "roughness": "textures/snow2_rough.webp",
+   "tile": 2.0
+  },
+  "soil": {
+   "color": "textures/soil_color.webp",
+   "normal": "textures/soil_normal.webp",
+   "roughness": "textures/soil_rough.webp",
+   "tile": 1.9999996423721313
+  },
+  "walnut": {
+   "color": "textures/walnut_color.webp",
+   "normal": "textures/walnut_normal.webp",
+   "roughness": "textures/walnut_rough.webp",
+   "tile": 1.0
   }
  },
  "sky": "sky/overcast.hdr",
@@ -123,10 +142,10 @@
    "audio/explosion4.mp3"
   ],
   "rifle": [
-   "audio/rifle1.mp3"
-  ],
-  "bolt": [
-   "audio/bolt1.mp3"
+   "audio/rifle1.mp3",
+   "audio/rifle2.mp3",
+   "audio/rifle3.mp3",
+   "audio/rifle4.mp3"
   ],
   "snow": [
    "audio/snow1.mp3",
@@ -139,7 +158,8 @@
    "audio/snow8.mp3"
   ],
   "cock": [
-   "audio/cock1.mp3"
+   "audio/cock1.mp3",
+   "audio/cock2.mp3"
   ],
   "holster": [
    "audio/holster1.mp3"
@@ -168,14 +188,162 @@
   "pistol": [
    "audio/pistol1.mp3",
    "audio/pistol2.mp3",
-   "audio/pistol3.mp3"
+   "audio/pistol3.mp3",
+   "audio/pistol4.mp3"
   ],
   "pain": [
    "audio/pain1.mp3",
    "audio/pain2.mp3",
    "audio/pain3.mp3",
    "audio/pain4.mp3",
-   "audio/pain5.mp3"
+   "audio/pain5.mp3",
+   "audio/pain6.mp3",
+   "audio/pain7.mp3",
+   "audio/pain8.mp3"
+  ],
+  "auto": [
+   "audio/auto1.mp3",
+   "audio/auto2.mp3",
+   "audio/auto3.mp3",
+   "audio/auto4.mp3",
+   "audio/auto5.mp3"
+  ],
+  "boltUp": [
+   "audio/boltUp1.mp3",
+   "audio/boltUp2.mp3",
+   "audio/boltUp3.mp3"
+  ],
+  "boltBack": [
+   "audio/boltBack1.mp3",
+   "audio/boltBack2.mp3",
+   "audio/boltBack3.mp3"
+  ],
+  "boltFwd": [
+   "audio/boltFwd1.mp3",
+   "audio/boltFwd2.mp3",
+   "audio/boltFwd3.mp3"
+  ],
+  "boltDown": [
+   "audio/boltDown1.mp3",
+   "audio/boltDown2.mp3",
+   "audio/boltDown3.mp3"
+  ],
+  "clipIn": [
+   "audio/clipIn1.mp3",
+   "audio/clipIn2.mp3",
+   "audio/clipIn3.mp3"
+  ],
+  "press": [
+   "audio/press1.mp3",
+   "audio/press2.mp3",
+   "audio/press3.mp3"
+  ],
+  "clipOut": [
+   "audio/clipOut1.mp3",
+   "audio/clipOut2.mp3",
+   "audio/clipOut3.mp3"
+  ],
+  "brass": [
+   "audio/brass1.mp3",
+   "audio/brass2.mp3",
+   "audio/brass3.mp3",
+   "audio/brass4.mp3"
+  ],
+  "shellIn": [
+   "audio/shellIn1.mp3",
+   "audio/shellIn2.mp3",
+   "audio/shellIn3.mp3",
+   "audio/shellIn4.mp3"
+  ],
+  "breakOpen": [
+   "audio/breakOpen1.mp3"
+  ],
+  "breakShut": [
+   "audio/breakShut1.mp3"
+  ],
+  "dry": [
+   "audio/dry1.mp3",
+   "audio/dry2.mp3"
+  ],
+  "panOff": [
+   "audio/panOff1.mp3"
+  ],
+  "panSeat": [
+   "audio/panSeat1.mp3",
+   "audio/panSeat2.mp3"
+  ],
+  "panTurn": [
+   "audio/panTurn1.mp3"
+  ],
+  "rack": [
+   "audio/rack1.mp3"
+  ],
+  "rackFwd": [
+   "audio/rackFwd1.mp3"
+  ],
+  "gear": [
+   "audio/gear1.mp3",
+   "audio/gear2.mp3",
+   "audio/gear3.mp3",
+   "audio/gear4.mp3"
+  ],
+  "grab": [
+   "audio/grab1.mp3",
+   "audio/grab2.mp3",
+   "audio/grab3.mp3"
+  ],
+  "cryB": [
+   "audio/cryB1.mp3",
+   "audio/cryB2.mp3",
+   "audio/cryB3.mp3",
+   "audio/cryB4.mp3",
+   "audio/cryB5.mp3"
+  ],
+  "cryG": [
+   "audio/cryG1.mp3",
+   "audio/cryG2.mp3",
+   "audio/cryG3.mp3",
+   "audio/cryG4.mp3"
+  ],
+  "lastB": [
+   "audio/lastB1.mp3",
+   "audio/lastB2.mp3"
+  ],
+  "lastG": [
+   "audio/lastG1.mp3"
+  ],
+  "callB": [
+   "audio/callB1.mp3",
+   "audio/callB2.mp3",
+   "audio/callB3.mp3",
+   "audio/callB4.mp3"
+  ],
+  "callG": [
+   "audio/callG1.mp3",
+   "audio/callG2.mp3",
+   "audio/callG3.mp3",
+   "audio/callG4.mp3"
+  ],
+  "groan": [
+   "audio/groan1.mp3",
+   "audio/groan2.mp3",
+   "audio/groan3.mp3",
+   "audio/groan4.mp3",
+   "audio/groan5.mp3",
+   "audio/groan6.mp3",
+   "audio/groan7.mp3",
+   "audio/groan8.mp3"
+  ],
+  "scream": [
+   "audio/scream1.mp3",
+   "audio/scream2.mp3",
+   "audio/scream3.mp3",
+   "audio/scream4.mp3"
+  ],
+  "rattle": [
+   "audio/rattle1.mp3",
+   "audio/rattle2.mp3",
+   "audio/rattle3.mp3"
   ]
  }
 }

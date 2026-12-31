@@ -1,10 +1,12 @@
 # Trenches: The Western Front
 
-A first-person World War I battlefield in the browser, seen through a body camera. Snowy trenches, a ruined church and village, a Lee-Enfield, a Gewehr 98 and a Webley revolver, and a battle going on around you. British troops wear khaki, flat helmets and a red triangle on the pack; Germans wear field grey and the deep steel helmet. It is still an early build.
+A first-person World War I battlefield in the browser, seen through a body camera. Snowy trenches, a ruined church and village, and a battle going on around you. It is still an early build.
 
 **Play:** https://davttedkf.github.io/trenches-somme/
 
-You need a computer with a keyboard and mouse. The first load is about 57 MB.
+You need a computer with a keyboard and mouse. The first load is about 83 MB.
+
+**Play** starts the morning's work: Company tells you what it knows by radio, and how you do it is up to you. Hold Tab for your orders and a trench map. **Free roam** drops you anywhere on the field with no orders.
 
 | Key | Action |
 | --- | --- |
@@ -14,14 +16,15 @@ You need a computer with a keyboard and mouse. The first load is about 57 MB.
 | Space | Jump, or climb out of a trench |
 | Left mouse | Fire |
 | Right mouse | Sights |
-| R | Reload |
-| 3 | Webley revolver |
-| E | Pick up your rifle |
-| V | Inspect the rifle |
+| R | Reload (fire to cut a revolver reload short) |
 | 1 / 2 | Lee-Enfield / Gewehr 98 |
-| B | Call a shell down nearby |
+| 3 | Webley revolver |
+| 4 | Lewis gun |
+| B | Ask the battery for a round where you are looking |
+| Tab | Hold for orders and map |
+| E | Pick up your rifle, or set the bomb |
+| V | Look over the rifle |
 | F | Free camera |
-| H | Hide the camera display |
 | Esc | Menu and settings |
 
 ## Credits
@@ -29,18 +32,23 @@ You need a computer with a keyboard and mouse. The first load is about 57 MB.
 These models, textures and sounds are used under the licences shown. Items marked "modified" were reduced, recoloured or cut into parts for the game.
 
 - [Trench set](https://sketchfab.com/3d-models/trench-set-f91624a4e7bd4832ba06f8f7f3ff45e5) by Richi_n12 (modified), CC BY 4.0
-- [Sandbag Wall - 24MB](https://sketchfab.com/3d-models/sandbag-wall-24mb-35f39f3b391040169eb04d9a339d88a5) by Mehdi Shahsavan (modified), CC BY 4.0
 - [Weathered Sandbag - 2048px²](https://sketchfab.com/3d-models/weathered-sandbag-2048px2-aff19e0501834ccaaf2c178a0f23751e) by Mark Peters (modified), CC BY 4.0
 - [Barrier _ Wooden_ Barbed_ Wire Protection_13_MB](https://sketchfab.com/3d-models/barrier---wooden--barbed--wire-protection-13-mb-a99f8daa113a4439b24869e41643ecb4) by Mehdi Shahsavan (modified), CC BY 4.0
-- [WWII British Soldier](https://sketchfab.com/3d-models/wwii-british-soldier-9af571fa416546f08dfc2ba95e604083) by patromes (modified), CC BY 4.0
 - [WW2 German Wehrmacht Soldier](https://sketchfab.com/3d-models/ww2-german-wehrmacht-soldier-8f519608b01247fbb9d7bc119ce961ff) by Tactical_Beard (modified), CC BY 4.0
 - [German Stahlhelm m16 (ww1)](https://sketchfab.com/3d-models/german-stahlhelm-m16-ww1-13fe570e7eb04b5bb44275e966f2991a) by Janovich (modified), CC BY 4.0
-- [Lee Enfield SMLE MKIII](https://sketchfab.com/3d-models/lee-enfield-smle-mkiii-7c35777ac96f4c6693b21a145a6dd7d5) by skaveria (modified), CC BY 4.0
 - [Gewehr 98 (ww1)](https://sketchfab.com/3d-models/gewehr-98-ww1-387295724d4d40c3867098e096a63318) by Janovich (modified), CC BY 4.0
-- [First Person arms](https://sketchfab.com/3d-models/first-person-arms-e3c42c05b22944e5839deb8e003f0987) by DJMaesen (modified), CC BY 4.0
 - [Bunker O3/23/A-160 Z](https://sketchfab.com/3d-models/bunker-o323a-160-z-11ae7599f3b640569f7ed4692acabf38) by matousekfoto (modified), CC BY 4.0
 - [British WW1 Military Helmet (Broken and New)](https://sketchfab.com/3d-models/british-ww1-military-helmet-broken-and-new-ca6bc7c0c6bd4b3cb18494265a4056fb) by NoodlePirate (modified), CC BY 4.0
 - [Vicker's Machine gun (ww1)](https://sketchfab.com/3d-models/vickers-machine-gun-ww1-fd9943363a5b47128e8a99777d7e70b7) by Janovich (modified), CC BY 4.0
+- [Lee Enfield MKIII](https://sketchfab.com/3d-models/lee-enfield-mkiii-f6a2160daf134071a84e3cae5f831875) by Giuliano.Sgroi (modified), CC BY 4.0
+- [Lewis Gun](https://sketchfab.com/3d-models/lewis-gun-fccd058c9c1640fba960aa44ba393f0a) by Stanley441 (modified), CC BY 4.0
+- [WW1 Artillery](https://sketchfab.com/3d-models/ww1-artillery-4ee955fda8db4a2ea9e6a5fe7beded21) by Lukas Bobor (modified), CC BY 4.0
+- [Old burlap bag photo scan](https://sketchfab.com/3d-models/old-burlap-bag-photo-scan-d52b9c947f994d528e872f71a1cabba1) by Teilor Andersen (modified), CC BY 4.0
+- [FREE Old war ammo case WW1-WW2](https://sketchfab.com/3d-models/free-old-war-ammo-case-ww1-ww2-d5d50decc3464768ad979bbee29e51af) by remidoes3d (modified), CC BY 4.0
+- [Mills Bomb](https://sketchfab.com/3d-models/mills-bomb-4e1d2979394742a89b186d304eafae1d) by venomousbadger (modified), CC BY 4.0
+- [American Walnut Veneer](https://polyhaven.com/a/american_walnut_veneer) by Jenelle van Heerden, Poly Haven, CC0
+- [Excavated Soil Wall](https://polyhaven.com/a/excavated_soil_wall) by Amal Kumar, Poly Haven, CC0
+- [Kokoro 82M, the voice on the radio](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad, Apache 2.0
 - [Universal Animation Library](https://quaternius.itch.io/universal-animation-library) by Quaternius, CC0
 - [Brown Mud 03](https://polyhaven.com/a/brown_mud_03) by Rob Tuytel, Poly Haven, CC0
 - [Muddy Tracks](https://polyhaven.com/a/muddy_tracks) by Amal Kumar, Poly Haven, CC0
@@ -87,6 +95,30 @@ These models, textures and sounds are used under the licences shown. Items marke
 - [Mauser 98k bolt](https://freesound.org/s/802673/) by Walking.With.Microphones, Freesound, CC0
 - [Distant Explosions](https://freesound.org/s/438693/) by craigsmith, Freesound, CC0
 - [Large Guns Fire, Shells Explode](https://freesound.org/s/486037/) by craigsmith, Freesound, CC0
-- three.js (MIT), Rapier (Apache 2.0), League Gothic, Barlow Condensed and B612 Mono (OFL)
-
-Every asset, with its source and licence, is listed in [ASSET_RESEARCH.md](ASSET_RESEARCH.md).
+- [Four death cries](https://github.com/freedoom/freedoom) by The Freedoom project (modified), BSD 3-Clause
+- [Revolver Reload Break 2](https://freesound.org/people/tkane0512/sounds/722902/) by tkane0512, Freesound (modified), CC0
+- [British Army Soldier WW2](https://sketchfab.com/3d-models/british-army-soldier-ww2-c3d6038952914362b897138deda762ef) by George Jakeli (modified), CC BY 4.0
+- [FP arms](https://sketchfab.com/3d-models/fp-arms-06ee1407117d4e5ab343becb4ee44bb6) by DJMaesen (modified), CC BY 4.0
+- [Webley Mark VI](https://sketchfab.com/3d-models/webley-mark-vi-9526c590364e42be8e20bbe1230cfe74) by ASHISH (modified), CC BY 4.0
+- [Old Military Crate](https://polyhaven.com/a/old_military_crate) by Jack Mavar, Poly Haven, CC0
+- [Wooden Military Crate](https://polyhaven.com/a/wooden_military_crate) by Prabhjinder Singh, Poly Haven, CC0
+- [Picke Dirty 01](https://polyhaven.com/a/picke_dirty_01) by Dennis Halbeck, Poly Haven, CC0
+- [Folding Wooden Stool](https://polyhaven.com/a/folding_wooden_stool) by Ulan Cabanilla, Poly Haven, CC0
+- [Brass Pot 02](https://polyhaven.com/a/brass_pot_02) by Rico Cilliers, Poly Haven, CC0
+- [Rock 07](https://polyhaven.com/a/rock_07) by Jenelle van Heerden, Poly Haven, CC0
+- [Oil Tin](https://polyhaven.com/a/oil_tin) by Niklas, Poly Haven, CC0
+- [Footsteps_Mountain_Boots_Snow_Walk_Mono](https://freesound.org/people/Nox_Sound/sounds/613849/) by Nox_Sound, Freesound, CC0
+- [Weapon_Revolver_Shots_Stereo](https://freesound.org/people/Nox_Sound/sounds/541818/) by Nox_Sound, Freesound, CC0
+- [Weapon_Revolver_Hammer_Mono](https://freesound.org/people/Nox_Sound/sounds/540065/) by Nox_Sound, Freesound, CC0
+- [22lr Revolver ejecting bullets from cylinder](https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/693125/) by serøutōnin--deprivəd, Freesound, CC0
+- [Holster Pistol](https://freesound.org/people/nioczkus/sounds/388819/) by nioczkus, Freesound, CC0
+- [BODY FALL - V HVY - DIRT](https://freesound.org/people/leonelmail/sounds/504626/) by leonelmail, Freesound, CC0
+- [Body fall](https://freesound.org/people/DylanTheFish/sounds/417994/) by DylanTheFish, Freesound, CC0
+- [soldier shouts "germans!" high](https://freesound.org/people/JD_Brick_Productions/sounds/620472/) by JD_Brick_Productions, Freesound, CC0
+- [Schnell, schnell](https://freesound.org/people/boomerangquest/sounds/237294/) by boomerangquest, Freesound, CC0
+- [BLLTBy_Bullet Fly By with Ricochet x 4](https://freesound.org/people/harrisonlace/sounds/886465/) by harrisonlace, Freesound, CC0
+- [Real Bullet Flyby Sound](https://freesound.org/people/qubodup/sounds/855248/) by qubodup, Freesound, CC0
+- [Voice_AdultMale_PainGrunts_09](https://freesound.org/people/MrFossy/sounds/547209/) by MrFossy, Freesound, CC0
+- [oof - qdo](https://freesound.org/people/qdo/sounds/528732/) by qdo, Freesound, CC0
+- [GRUNT 2](https://freesound.org/people/vmgraw/sounds/257709/) by vmgraw, Freesound, CC0
+- [three.js, Rapier, League Gothic, Barlow Condensed, Special Elite](https://threejs.org) by their respective authors, MIT, Apache 2.0, OFL
