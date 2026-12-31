@@ -80,9 +80,6 @@ Every item below is free, was downloaded and is in the game. New items in this u
 | Schnell, schnell **new** | boomerangquest, Freesound | <https://freesound.org/people/boomerangquest/sounds/237294/> | WAV/FLAC source, HQ preview used | CC0 | No | Sound |
 | BLLTBy_Bullet Fly By with Ricochet x 4 **new** | harrisonlace, Freesound | <https://freesound.org/people/harrisonlace/sounds/886465/> | WAV/FLAC source, HQ preview used | CC0 | No | Sound |
 | Real Bullet Flyby Sound **new** | qubodup, Freesound | <https://freesound.org/people/qubodup/sounds/855248/> | WAV/FLAC source, HQ preview used | CC0 | No | Sound |
-| Voice_AdultMale_PainGrunts_09 **new** | MrFossy, Freesound | <https://freesound.org/people/MrFossy/sounds/547209/> | WAV/FLAC source, HQ preview used | CC0 | No | Sound |
-| oof - qdo **new** | qdo, Freesound | <https://freesound.org/people/qdo/sounds/528732/> | WAV/FLAC source, HQ preview used | CC0 | No | Sound |
-| GRUNT 2 **new** | vmgraw, Freesound | <https://freesound.org/people/vmgraw/sounds/257709/> | WAV/FLAC source, HQ preview used | CC0 | No | Sound |
 
 ## Where they live
 
@@ -112,6 +109,7 @@ Every item below is free, was downloaded and is in the game. New items in this u
 | American Walnut Veneer | Jenelle van Heerden, Poly Haven | <https://polyhaven.com/a/american_walnut_veneer> |  | CC0 | No | Weapons, props or surfaces |
 | Excavated Soil Wall | Amal Kumar, Poly Haven | <https://polyhaven.com/a/excavated_soil_wall> |  | CC0 | No | Weapons, props or surfaces |
 | Kokoro 82M, the voice on the radio | hexgrad | <https://huggingface.co/hexgrad/Kokoro-82M> |  | Apache 2.0 | Yes | Sound |
-| Four death cries | The Freedoom project (modified) | <https://github.com/freedoom/freedoom> |  | BSD 3-Clause | Yes | Sound |
 | Revolver Reload Break 2 | tkane0512, Freesound (modified) | <https://freesound.org/people/tkane0512/sounds/722902/> |  | CC0 | No | Sound |
 | three.js, Rapier, League Gothic, Barlow Condensed, Special Elite | their respective authors | <https://threejs.org> |  | MIT, Apache 2.0, OFL | Yes | Weapons, props or surfaces |
+| Pain part 2: groan, torture, suffering, despair, man, male | kentspublicdomain, Freesound (modified) | <https://freesound.org/people/kentspublicdomain/sounds/344681> | WAV | CC0 | No | Sound |
+| male scream pain torture | martian, Freesound (modified) | <https://freesound.org/s/530471> | WAV | CC0 | No | Sound |

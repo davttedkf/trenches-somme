@@ -95,8 +95,9 @@ These models, textures and sounds are used under the licences shown. Items marke
 - [Mauser 98k bolt](https://freesound.org/s/802673/) by Walking.With.Microphones, Freesound, CC0
 - [Distant Explosions](https://freesound.org/s/438693/) by craigsmith, Freesound, CC0
 - [Large Guns Fire, Shells Explode](https://freesound.org/s/486037/) by craigsmith, Freesound, CC0
-- [Four death cries](https://github.com/freedoom/freedoom) by The Freedoom project (modified), BSD 3-Clause
 - [Revolver Reload Break 2](https://freesound.org/people/tkane0512/sounds/722902/) by tkane0512, Freesound (modified), CC0
+- [Pain part 2: groan, torture, suffering, despair, man, male](https://freesound.org/people/kentspublicdomain/sounds/344681) by kentspublicdomain, Freesound (modified), CC0
+- [male scream pain torture](https://freesound.org/s/530471) by martian, Freesound (modified), CC0
 - [British Army Soldier WW2](https://sketchfab.com/3d-models/british-army-soldier-ww2-c3d6038952914362b897138deda762ef) by George Jakeli (modified), CC BY 4.0
 - [FP arms](https://sketchfab.com/3d-models/fp-arms-06ee1407117d4e5ab343becb4ee44bb6) by DJMaesen (modified), CC BY 4.0
 - [Webley Mark VI](https://sketchfab.com/3d-models/webley-mark-vi-9526c590364e42be8e20bbe1230cfe74) by ASHISH (modified), CC BY 4.0
@@ -118,7 +119,4 @@ These models, textures and sounds are used under the licences shown. Items marke
 - [Schnell, schnell](https://freesound.org/people/boomerangquest/sounds/237294/) by boomerangquest, Freesound, CC0
 - [BLLTBy_Bullet Fly By with Ricochet x 4](https://freesound.org/people/harrisonlace/sounds/886465/) by harrisonlace, Freesound, CC0
 - [Real Bullet Flyby Sound](https://freesound.org/people/qubodup/sounds/855248/) by qubodup, Freesound, CC0
-- [Voice_AdultMale_PainGrunts_09](https://freesound.org/people/MrFossy/sounds/547209/) by MrFossy, Freesound, CC0
-- [oof - qdo](https://freesound.org/people/qdo/sounds/528732/) by qdo, Freesound, CC0
-- [GRUNT 2](https://freesound.org/people/vmgraw/sounds/257709/) by vmgraw, Freesound, CC0
 - [three.js, Rapier, League Gothic, Barlow Condensed, Special Elite](https://threejs.org) by their respective authors, MIT, Apache 2.0, OFL

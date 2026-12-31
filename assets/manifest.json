@@ -338,12 +338,38 @@
    "audio/scream1.mp3",
    "audio/scream2.mp3",
    "audio/scream3.mp3",
-   "audio/scream4.mp3"
+   "audio/scream4.mp3",
+   "audio/scream5.mp3",
+   "audio/scream6.mp3",
+   "audio/scream7.mp3"
   ],
   "rattle": [
    "audio/rattle1.mp3",
    "audio/rattle2.mp3",
    "audio/rattle3.mp3"
+  ],
+  "die": [
+   "audio/die1.mp3",
+   "audio/die2.mp3",
+   "audio/die3.mp3"
+  ],
+  "hurtN": [
+   "audio/hurtN1.mp3",
+   "audio/hurtN2.mp3",
+   "audio/hurtN3.mp3",
+   "audio/hurtN4.mp3",
+   "audio/hurtN5.mp3",
+   "audio/hurtN6.mp3",
+   "audio/hurtN7.mp3",
+   "audio/hurtN8.mp3"
+  ],
+  "moan": [
+   "audio/moan1.mp3",
+   "audio/moan2.mp3",
+   "audio/moan3.mp3",
+   "audio/moan4.mp3",
+   "audio/moan5.mp3",
+   "audio/moan6.mp3"
   ]
  }
 }
