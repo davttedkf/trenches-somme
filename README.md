@@ -119,4 +119,4 @@ These models, textures and sounds are used under the licences shown. Items marke
 - [Schnell, schnell](https://freesound.org/people/boomerangquest/sounds/237294/) by boomerangquest, Freesound, CC0
 - [BLLTBy_Bullet Fly By with Ricochet x 4](https://freesound.org/people/harrisonlace/sounds/886465/) by harrisonlace, Freesound, CC0
 - [Real Bullet Flyby Sound](https://freesound.org/people/qubodup/sounds/855248/) by qubodup, Freesound, CC0
-- [three.js, Rapier, League Gothic, Barlow Condensed, Special Elite](https://threejs.org) by their respective authors, MIT, Apache 2.0, OFL
+- [three.js, Rapier, League Gothic, Barlow Condensed, Special Elite, La Belle Aurore](https://threejs.org) by their respective authors, MIT, Apache 2.0, OFL
