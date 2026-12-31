@@ -1,0 +1,132 @@
+{
+  "textures": {
+    "mud": {
+      "color": "textures/mud_color.webp",
+      "normal": "textures/mud_normal.webp",
+      "roughness": "textures/mud_rough.webp",
+      "tile": 3.2
+    },
+    "tracks": {
+      "color": "textures/tracks_color.webp",
+      "normal": "textures/tracks_normal.webp",
+      "roughness": "textures/tracks_rough.webp"
+    },
+    "planks": {
+      "color": "textures/planks_color.webp",
+      "normal": "textures/planks_normal.webp",
+      "roughness": "textures/planks_rough.webp"
+    },
+    "hessian": {
+      "color": "textures/hessian_color.webp",
+      "normal": "textures/hessian_normal.webp",
+      "roughness": "textures/hessian_rough.webp"
+    },
+    "snow": {
+      "color": "textures/snow_color.webp",
+      "normal": "textures/snow_normal.webp",
+      "roughness": "textures/snow_rough.webp"
+    },
+    "bark": {
+      "color": "textures/bark_color.webp",
+      "normal": "textures/bark_normal.webp",
+      "roughness": "textures/bark_rough.webp"
+    },
+    "iron": {
+      "color": "textures/iron_color.webp",
+      "normal": "textures/iron_normal.webp",
+      "roughness": "textures/iron_rough.webp"
+    },
+    "concrete": {
+      "color": "textures/concrete_color.webp",
+      "normal": "textures/concrete_normal.webp",
+      "roughness": "textures/concrete_rough.webp"
+    },
+    "redbrick": {
+      "color": "textures/redbrick_color.webp",
+      "normal": "textures/redbrick_normal.webp",
+      "roughness": "textures/redbrick_rough.webp",
+      "tile": 1.2000000476837158
+    },
+    "limestone": {
+      "color": "textures/limestone_color.webp",
+      "normal": "textures/limestone_normal.webp",
+      "roughness": "textures/limestone_rough.webp",
+      "tile": 2.0
+    },
+    "plaster": {
+      "color": "textures/plaster_color.webp",
+      "normal": "textures/plaster_normal.webp",
+      "roughness": "textures/plaster_rough.webp",
+      "tile": 1.0
+    },
+    "oldwood": {
+      "color": "textures/oldwood_color.webp",
+      "normal": "textures/oldwood_normal.webp",
+      "roughness": "textures/oldwood_rough.webp",
+      "tile": 0.5
+    },
+    "oak": {
+      "color": "textures/oak_color.webp",
+      "normal": "textures/oak_normal.webp",
+      "roughness": "textures/oak_rough.webp",
+      "tile": 0.9999990463256836
+    },
+    "rust": {
+      "color": "textures/rust_color.webp",
+      "normal": "textures/rust_normal.webp",
+      "roughness": "textures/rust_rough.webp",
+      "tile": 1.0
+    },
+    "debris": {
+      "color": "textures/debris_color.webp",
+      "normal": "textures/debris_normal.webp",
+      "roughness": "textures/debris_rough.webp",
+      "tile": 2.0
+    }
+  },
+  "sky": "sky/overcast.hdr",
+  "audio": {
+    "wind": "audio/wind.mp3",
+    "mud": [
+      "audio/mud1.mp3",
+      "audio/mud2.mp3",
+      "audio/mud3.mp3",
+      "audio/mud4.mp3",
+      "audio/mud5.mp3",
+      "audio/mud6.mp3",
+      "audio/mud7.mp3",
+      "audio/mud8.mp3"
+    ],
+    "wood": [
+      "audio/wood1.mp3",
+      "audio/wood2.mp3",
+      "audio/wood3.mp3",
+      "audio/wood4.mp3",
+      "audio/wood5.mp3",
+      "audio/wood6.mp3",
+      "audio/wood7.mp3",
+      "audio/wood8.mp3"
+    ],
+    "distant": [
+      "audio/distant1.mp3",
+      "audio/distant2.mp3",
+      "audio/distant3.mp3",
+      "audio/distant4.mp3",
+      "audio/distant5.mp3",
+      "audio/distant6.mp3",
+      "audio/distant7.mp3"
+    ],
+    "explosion": [
+      "audio/explosion1.mp3",
+      "audio/explosion2.mp3",
+      "audio/explosion3.mp3",
+      "audio/explosion4.mp3"
+    ],
+    "rifle": [
+      "audio/rifle1.mp3"
+    ],
+    "bolt": [
+      "audio/bolt1.mp3"
+    ]
+  }
+}
