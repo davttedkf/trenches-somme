@@ -4,7 +4,7 @@
    "color": "textures/mud_color.webp",
    "normal": "textures/mud_normal.webp",
    "roughness": "textures/mud_rough.webp",
-   "tile": 3.2
+   "tile": 1.6
   },
   "tracks": {
    "color": "textures/tracks_color.webp",
@@ -101,6 +101,12 @@
    "normal": "textures/walnut_normal.webp",
    "roughness": "textures/walnut_rough.webp",
    "tile": 1.0
+  },
+  "trunk": {
+   "color": "textures/trunk_color.webp",
+   "normal": "textures/trunk_normal.webp",
+   "roughness": "textures/oak_rough.webp",
+   "tile": 1.25
   }
  },
  "sky": "sky/overcast.hdr",
