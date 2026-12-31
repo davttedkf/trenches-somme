@@ -109,7 +109,7 @@
    "tile": 1.25
   }
  },
- "sky": "sky/overcast.hdr",
+ "sky": "sky/winter.hdr",
  "audio": {
   "wind": "audio/wind.mp3",
   "mud": [
