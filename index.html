@@ -2,16 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>The Somme, Sector 04: map preview</title>
+<title>Trenches: The Western Front</title>
 <meta name="claude:search" content="A first-person World War I battlefield preview in the browser, seen through a body camera: snowy trenches, a ruined church and village, dead woodland, a Lee-Enfield and a Gewehr 98 to fire and reload, and shells falling at random. No enemies yet.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script type="module" src="./assets/map-DMx8Jzm0.js"></script>
-  <link rel="modulepreload" href="./assets/credits-ozbwch7I.js">
-  <link rel="stylesheet" href="./assets/credits-CXjMwPsH.css">
+  <script type="module" src="./assets/map-DDGxqqVL.js"></script>
+  <link rel="modulepreload" href="./assets/credits-CoZEl5fH.js">
+  <link rel="stylesheet" href="./assets/credits-DNKVnZCq.css">
+  <link rel="stylesheet" href="./assets/map-Dk1zsZCo.css">
 </head>
 <body>
 <canvas id="game" tabindex="0" aria-label="Battlefield map"></canvas>
-<div id="views"></div>
-<div id="boot"><h1>Sector 04</h1><p>The Somme</p><div class="bar"><i></i></div><small>Loading the battlefield</small></div>
+<div id="osd" hidden><div class="tl"><i></i><b id="tc">REC 05:47:12:00</b><span id="who">CAM 04</span></div><div class="tr"><span id="sigb" aria-label="Signal"><s></s><s></s><s></s><s></s><s></s></span><span id="bat"><u></u></span></div><div id="mark" hidden><p></p></div><div id="note"></div></div>
+<div id="lost" hidden><b></b><span></span></div>
+<div id="menu" hidden></div>
+<div id="boot"><canvas id="noise" width="320" height="180"></canvas><div class="in"><p class="id">BODY CAM 04</p><h1>Trenches</h1><p class="where">Somme, Sector 04<br>12 February 1917</p><ol id="steps"></ol><div class="strip" role="progressbar" aria-label="Loading"></div><small></small></div></div>
 </body>
 </html>

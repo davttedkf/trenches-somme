@@ -1,6 +1,6 @@
 # Trenches: The Western Front
 
-A first-person World War I battlefield in the browser, seen through a body camera. Snowy trenches, a ruined church and village, a Lee-Enfield and a Gewehr 98, and shells that fall at random. It is an early preview: there are no enemies yet.
+A first-person World War I battlefield in the browser, seen through a body camera. Snowy trenches, a ruined church and village, a Lee-Enfield and a Gewehr 98, and a battle going on around you. It is an early preview: soldiers on both sides fire, but you can't fight them yet.
 
 **Play:** https://davttedkf.github.io/trenches-somme/
 
@@ -15,11 +15,13 @@ You need a computer with a keyboard and mouse. The first load is about 57 MB.
 | Left mouse | Fire |
 | Right mouse | Sights |
 | R | Reload |
+| E | Pick up your rifle |
 | V | Inspect the rifle |
 | 1 / 2 | Lee-Enfield / Gewehr 98 |
 | B | Call a shell down nearby |
-| N | Shelling on or off |
-| Q | Quality |
+| F | Free camera |
+| H | Hide the camera display |
+| Esc | Menu and settings |
 
 ## Credits
 
@@ -84,4 +86,4 @@ These models, textures and sounds are used under the licences shown. Items marke
 - [Mauser 98k bolt](https://freesound.org/s/802673/) by Walking.With.Microphones, Freesound, CC0
 - [Distant Explosions](https://freesound.org/s/438693/) by craigsmith, Freesound, CC0
 - [Large Guns Fire, Shells Explode](https://freesound.org/s/486037/) by craigsmith, Freesound, CC0
-- three.js (MIT), Rapier (Apache 2.0), League Gothic and Barlow Condensed (OFL)
+- three.js (MIT), Rapier (Apache 2.0), League Gothic, Barlow Condensed and B612 Mono (OFL)
