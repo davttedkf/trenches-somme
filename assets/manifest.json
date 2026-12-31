@@ -376,6 +376,20 @@
    "audio/moan4.mp3",
    "audio/moan5.mp3",
    "audio/moan6.mp3"
+  ],
+  "talk": [
+   "audio/talk1.mp3",
+   "audio/talk2.mp3",
+   "audio/talk3.mp3",
+   "audio/talk4.mp3",
+   "audio/talk5.mp3",
+   "audio/talk6.mp3",
+   "audio/talk7.mp3",
+   "audio/talk8.mp3",
+   "audio/talk9.mp3",
+   "audio/talk10.mp3",
+   "audio/talk11.mp3",
+   "audio/talk12.mp3"
   ]
  }
 }

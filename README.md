@@ -124,3 +124,12 @@ These models, textures and sounds are used under the licences shown. Items marke
 - [BLLTBy_Bullet Fly By with Ricochet x 4](https://freesound.org/people/harrisonlace/sounds/886465/) by harrisonlace, Freesound, CC0
 - [Real Bullet Flyby Sound](https://freesound.org/people/qubodup/sounds/855248/) by qubodup, Freesound, CC0
 - [three.js, Rapier, League Gothic, Barlow Condensed, Special Elite, La Belle Aurore](https://threejs.org) by their respective authors, MIT, Apache 2.0, OFL
+
+
+## Music
+All by Scott Buckley, www.scottbuckley.com.au, released under CC BY 4.0 (loudness levelled for the game). Must stay credited, and must not be registered with Content ID.
+- [The Long Dark](https://www.scottbuckley.com.au/library/the-long-dark/)
+- [Uprising](https://www.scottbuckley.com.au/library/uprising/)
+- [Vanguard](https://www.scottbuckley.com.au/library/vanguard/)
+- [Chronicle](https://www.scottbuckley.com.au/library/chronicle/)
+- [And Then We Rest](https://www.scottbuckley.com.au/library/and-then-we-rest/)
