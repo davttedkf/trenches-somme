@@ -136,3 +136,5 @@ All by Scott Buckley, www.scottbuckley.com.au, released under CC BY 4.0 (loudnes
 
 ## Film props
 - [Vintage Crutches 01](https://polyhaven.com/a/vintage_crutches_01), James Ray Cock, Poly Haven, CC0
+- [Street Rat](https://polyhaven.com/a/street_rat), Sean Buckley, Poly Haven, CC0
+- Military crawl motion capture: Open Motion Project by ACCAD, The Ohio State University, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), modified. https://accad.osu.edu/research/motion-lab/mocap-system-and-data
