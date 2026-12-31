@@ -14,6 +14,11 @@ Every item below is free, was downloaded and is in the game. New items in this u
 | British WW1 Military Helmet (Broken and New) | NoodlePirate (modified) | <https://sketchfab.com/3d-models/british-ww1-military-helmet-broken-and-new-ca6bc7c0c6bd4b3cb18494265a4056fb> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
 | Vicker's Machine gun (ww1) | Janovich (modified) | <https://sketchfab.com/3d-models/vickers-machine-gun-ww1-fd9943363a5b47128e8a99777d7e70b7> | GLB | CC BY 4.0 | Yes | World, uniforms or surfaces |
 | Universal Animation Library | Quaternius | <https://quaternius.itch.io/universal-animation-library> |  | CC0 | No | World, uniforms or surfaces |
+| Winchester Model 1897 | buh | <https://sketchfab.com/3d-models/winchester-model-1897-6194ecd23344442fb23f5820f895a0d8> | GLB | CC BY 4.0 | Yes | Trench gun |
+| Weathered Brown Planks | Poly Haven | <https://polyhaven.com/a/weathered_brown_planks> | JPG / EXR | CC0 | No | Trench boards |
+| Wood Trunk Wall | Poly Haven | <https://polyhaven.com/a/wood_trunk_wall> | JPG / EXR | CC0 | No | Trench posts |
+| Brown Mud 02 | Poly Haven | <https://polyhaven.com/a/brown_mud_02> | JPG / EXR | CC0 | No | Trench walls |
+| Rust Coarse 01 | Poly Haven | <https://polyhaven.com/a/rust_coarse_01> | JPG / EXR | CC0 | No | Metal sheets |
 | Brown Mud 03 | Rob Tuytel, Poly Haven | <https://polyhaven.com/a/brown_mud_03> | glTF / EXR / PNG | CC0 | No | World, uniforms or surfaces |
 | Muddy Tracks | Amal Kumar, Poly Haven | <https://polyhaven.com/a/muddy_tracks> | glTF / EXR / PNG | CC0 | No | World, uniforms or surfaces |
 | Weathered Planks | Dario Barresi, Dimitrios Savva, Poly Haven | <https://polyhaven.com/a/weathered_planks> | glTF / EXR / PNG | CC0 | No | World, uniforms or surfaces |

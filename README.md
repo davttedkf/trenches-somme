@@ -52,6 +52,8 @@ These models, textures and sounds are used under the licences shown. Items marke
 - [Excavated Soil Wall](https://polyhaven.com/a/excavated_soil_wall) by Amal Kumar, Poly Haven, CC0
 - [Kokoro 82M, the voice on the radio](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad, Apache 2.0
 - [Universal Animation Library](https://quaternius.itch.io/universal-animation-library) by Quaternius, CC0
+- [Winchester Model 1897](https://sketchfab.com/3d-models/winchester-model-1897-6194ecd23344442fb23f5820f895a0d8) by buh, CC BY 4.0, modified
+- [Weathered Brown Planks](https://polyhaven.com/a/weathered_brown_planks), [Wood Trunk Wall](https://polyhaven.com/a/wood_trunk_wall), [Brown Mud 02](https://polyhaven.com/a/brown_mud_02), [Rust Coarse 01](https://polyhaven.com/a/rust_coarse_01), Poly Haven, CC0
 - [Brown Mud 03](https://polyhaven.com/a/brown_mud_03) by Rob Tuytel, Poly Haven, CC0
 - [Muddy Tracks](https://polyhaven.com/a/muddy_tracks) by Amal Kumar, Poly Haven, CC0
 - [Weathered Planks](https://polyhaven.com/a/weathered_planks) by Dario Barresi, Dimitrios Savva, Poly Haven, CC0
