@@ -1,6 +1,6 @@
 # Trenches: The Western Front
 
-A first-person World War I battlefield in the browser, seen through a body camera. Snowy trenches, a ruined church and village, a Lee-Enfield and a Gewehr 98, and a battle going on around you. It is an early preview: soldiers on both sides fire, but you can't fight them yet.
+A first-person World War I battlefield in the browser, seen through a body camera. Snowy trenches, a ruined church and village, a Lee-Enfield, a Gewehr 98 and a Webley revolver, and a battle going on around you. British troops wear khaki, flat helmets and a red triangle on the pack; Germans wear field grey and the deep steel helmet. It is still an early build.
 
 **Play:** https://davttedkf.github.io/trenches-somme/
 
@@ -15,6 +15,7 @@ You need a computer with a keyboard and mouse. The first load is about 57 MB.
 | Left mouse | Fire |
 | Right mouse | Sights |
 | R | Reload |
+| 3 | Webley revolver |
 | E | Pick up your rifle |
 | V | Inspect the rifle |
 | 1 / 2 | Lee-Enfield / Gewehr 98 |
@@ -87,3 +88,5 @@ These models, textures and sounds are used under the licences shown. Items marke
 - [Distant Explosions](https://freesound.org/s/438693/) by craigsmith, Freesound, CC0
 - [Large Guns Fire, Shells Explode](https://freesound.org/s/486037/) by craigsmith, Freesound, CC0
 - three.js (MIT), Rapier (Apache 2.0), League Gothic, Barlow Condensed and B612 Mono (OFL)
+
+Every asset, with its source and licence, is listed in [ASSET_RESEARCH.md](ASSET_RESEARCH.md).
