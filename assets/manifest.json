@@ -318,6 +318,11 @@
   "lastG": [
    "audio/lastG1.mp3"
   ],
+  "bombB": [
+   "audio/bombB1.mp3",
+   "audio/bombB2.mp3",
+   "audio/bombB3.mp3"
+  ],
   "callB": [
    "audio/callB1.mp3",
    "audio/callB2.mp3",
